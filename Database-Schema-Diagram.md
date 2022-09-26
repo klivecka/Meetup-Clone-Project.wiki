@@ -1,1 +1,1 @@
-![](images/db schema.png)
+![](https://github.com/klivecka/Meetup-Clone-Project/blob/1457de2aca23b00ee48e7d8a2747418642b2add6/images/db%20schema.png)
