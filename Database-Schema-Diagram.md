@@ -1,1 +1,1 @@
-<img src="images/db schema.png">
+![](images/db schema.png)
